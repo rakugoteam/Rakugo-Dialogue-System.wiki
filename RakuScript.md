@@ -1,3 +1,9 @@
+**RakuScript** is Rakugo Dialogue scripting language inspired by Ren'Py Scripting Langue.
+You can use with RakuScriptDialogue node or using:
+```gdscript
+Rakugo.parse_script("path/to/raku_script.rk")
+```
+
 # Character
 ```character [char_tag] [char_name]```
 
