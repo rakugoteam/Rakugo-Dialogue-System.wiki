@@ -24,7 +24,7 @@ func _on_step():
 func _on_ask(character:Dictionary, question:String, default_answer:String):
   prints("ask", character.get("name", "null"), question, default_answer)
 
-func _on_menu(choices):
+func _on_menu(choices:Array):
   prints("menu", choices)
 	
 func _on_parser_unhandled_regex(key:String, result:RegExMatch):
