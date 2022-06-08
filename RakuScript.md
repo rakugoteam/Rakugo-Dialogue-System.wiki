@@ -17,11 +17,9 @@ If this variable already exist, value is replaced by new one.
 
 Exemple
 
-```
-life = 5
-life = max_life
-life = Gd.max_life
-```
+```life = 5```
+```life = max_life```
+```life = Gd.max_life```
 
 # Character's variable
 ```[char_tag].[var_name] = [value] or [other_var_name] or [char_tag].[var_name]```
@@ -34,11 +32,9 @@ If this variable already exist on this character, value is replaced by new one.
 
 Exemple
 
-```
-Gd.friendship = 5
-Gd.friendship = max_friendship
-Gd.friendship = Gd.max_friendship
-```
+```Gd.friendship = 5```
+```Gd.friendship = max_friendship```
+```Gd.friendship = Gd.max_friendship```
 
 # Say
 ```[String]```
