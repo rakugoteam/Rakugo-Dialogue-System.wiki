@@ -18,7 +18,9 @@ If this variable already exist, value is replaced by new one.
 Exemple
 
 ```life = 5```
+
 ```life = max_life```
+
 ```life = Gd.max_life```
 
 # Character's variable
@@ -33,7 +35,9 @@ If this variable already exist on this character, value is replaced by new one.
 Exemple
 
 ```Gd.friendship = 5```
+
 ```Gd.friendship = max_friendship```
+
 ```Gd.friendship = Gd.max_friendship```
 
 # Say
