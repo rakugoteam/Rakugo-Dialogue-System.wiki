@@ -68,8 +68,9 @@ send when a [[Ask|RakuScript#Ask]] instruction is executed
 ### parse_script(file_name:String)
 ### save_game(save_name:String = "quick")
 ### load_game(save_name:String = "quick")
-### is_waiting_step()
-### is_waiting_ask_return()
+### is_waiting_step() -> bool
+Returns true when Rakugo expects interaction with the user, otherwise false.
+### is_waiting_ask_return() -> bool
 ### ask_return(result:Variant)
-### is_waiting_menu_return()
+### is_waiting_menu_return() -> bool
 ### menu_return(index:int)
