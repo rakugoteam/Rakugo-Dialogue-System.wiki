@@ -45,7 +45,7 @@ Exemple
 
 Say String
 
-After a Say is read, Rakugo automatically waiting a user interaction, so it send a step signal.
+After a Say is read, Rakugo automatically waiting, it send a [[step|Rakugo-singleton#step]] signal.
 
 Exemple
 
