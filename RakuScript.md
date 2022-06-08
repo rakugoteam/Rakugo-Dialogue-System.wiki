@@ -45,6 +45,8 @@ Exemple
 
 Say String
 
+After a Say is read, Rakugo automatically waiting a user interaction, so it send a step signal.
+
 Exemple
 
 ```"Hello, world !"```
@@ -65,7 +67,11 @@ Exemple
 
 ```"My name is <Gd.name>, and I have <life> point of life"```
 # Ask
+After a Ask is read, Rakugo automatically waiting a user interaction, so it send a step signal.
+
 # Menu
+After a Menu is read, Rakugo automatically waiting a user interaction, so it send a step signal.
+
 # Jump
 ## Jump If
 # Full Exemple
