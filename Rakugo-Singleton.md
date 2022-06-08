@@ -54,9 +54,12 @@ send after a [[Say|RakuScript#Say]] instruction is executed.
 Rakugo script reading process is stop, and expects call of [[do_step|Rakugo-Singleton#do_step]].
 
 ### ask (character:Dictionary, question:String, default_answer:String)
-send when a [[Ask|RakuScript#Ask]] instruction is executed
+send when a [[Ask|RakuScript#Ask]] instruction is executed.
+
+Rakugo script reading process is stop, and expects call of [[ask_return|Rakugo-Singleton#ask_returnresultvariant]].
 
 ### menu (choices)
+Rakugo script reading process is stop, and expects call of [[menu_return|Rakugo-Singleton#menu_returnindexint]].
 ### parser_unhandled_regex(key:String, result:RegExMatch)
 
 ## Functions
