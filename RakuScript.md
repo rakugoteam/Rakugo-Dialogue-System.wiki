@@ -4,6 +4,7 @@
 Create a new character with this char_tag and char_name
 
 Exemple
+
 ```character Gd Godot```
 # Variable
 ```[var_name] = [value] or [other_var_name] or [char_tag].[var_name]```
@@ -15,6 +16,7 @@ If other_var_name is defined, use value of other_var_name.
 If this variable already exist, value is replaced by new one.
 
 Exemple
+
 ```life = 5
 life = max_life
 life = Gd.max_life```
@@ -28,6 +30,7 @@ If other_var_name or char_tag.var_name is defined, use value of other_var_name o
 If this variable already exist on this character, value is replaced by new one.
 
 Exemple
+
 ```Gd.friendship = 5
 Gd.friendship = max_friendship
 Gd.friendship = Gd.max_friendship```
@@ -38,6 +41,7 @@ Gd.friendship = Gd.max_friendship```
 Say String
 
 Exemple
+
 ```"Hello, world !"```
 ## character say
 ```[char_tag] [String]```
@@ -45,6 +49,7 @@ Exemple
 Character with this char_tag say [String]
 
 Exemple
+
 ```Gd "Hello !"```
 ## Use variables
 ```<[var_name]> or <[char_tag].[var_name]>```
@@ -52,6 +57,7 @@ Exemple
 You can use variables in Say, replace it by values
 
 Exemple
+
 ```"My name is <Gd.name>, and I have <life> point of life"```
 # Ask
 # Menu
