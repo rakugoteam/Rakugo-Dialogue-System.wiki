@@ -20,6 +20,7 @@ Exemple
 ```life = 5
 life = max_life
 life = Gd.max_life```
+
 # Character's variable
 ```[char_tag].[var_name] = [value] or [other_var_name] or [char_tag].[var_name]```
 
