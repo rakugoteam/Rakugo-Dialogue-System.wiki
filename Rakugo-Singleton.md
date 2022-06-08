@@ -49,7 +49,9 @@ func _process(delta):
 send when a [[Say|RakuScript#Say]] instruction is executed
 
 ### step
-send when Rakugo wait a user interaction
+send after a [[Say|RakuScript#Say]] instruction is read.
+
+Rakugo script reading process is stop, and expects call of [[do_step|Rakugo-Singleton#do_step]].
 
 ### ask (character:Dictionary, question:String, default_answer:String)
 send when a [[Ask|RakuScript#Ask]] instruction is executed
