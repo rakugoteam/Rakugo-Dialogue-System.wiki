@@ -46,10 +46,10 @@ func _process(delta):
 # References
 ## Signals
 ### say (character:Dictionary, text:String)
-send when a [[Say|RakuScript#Say]] instruction is executed
+send when a [[Say|RakuScript#Say]] instruction is executed.
 
 ### step
-send after a [[Say|RakuScript#Say]] instruction is read.
+send after a [[Say|RakuScript#Say]] instruction is executed.
 
 Rakugo script reading process is stop, and expects call of [[do_step|Rakugo-Singleton#do_step]].
 
@@ -71,9 +71,9 @@ send when a [[Ask|RakuScript#Ask]] instruction is executed
 ### save_game(save_name:String = "quick")
 ### load_game(save_name:String = "quick")
 ### is_waiting_step() -> bool
-Returns true when Rakugo expects call of [[do_step|Rakugo-Singleton#do_step]].
+Returns true when Rakugo script reading process is stop, and expects call of [[do_step|Rakugo-Singleton#do_step]].
 ### do_step()
-Use it when [[is_waiting_step|Rakugo-Singleton#is_waiting_step]] return true, to continue process.
+Use it when [[is_waiting_step|Rakugo-Singleton#is_waiting_step]] return true, to continue script reading process.
 ### is_waiting_ask_return() -> bool
 ### ask_return(result:Variant)
 ### is_waiting_menu_return() -> bool
