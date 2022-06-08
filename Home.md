@@ -1,6 +1,6 @@
 Welcome to the Rakugo wiki!
 
-#Learn
+# Learn
 - how to use [[Rakugo Singleton|Rakugo Singleton]]
 - how to make script in [[RakuScript|RakuScript]]
 # Things you need to know
