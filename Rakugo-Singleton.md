@@ -19,7 +19,7 @@ func _on_say(character:Dictionary, text:String):
   prints("say", character.get("name", "null"), text)
 
 func _on_step():
-  prints("Press 'Enter' to continue...\n")
+  prints("Press 'Enter' to continue...")
 	
 func _on_ask(character:Dictionary, question:String, default_answer:String):
   prints("ask", character.get("name", "null"), question, default_answer)
