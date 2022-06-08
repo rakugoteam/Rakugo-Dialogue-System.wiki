@@ -58,7 +58,7 @@ send when a [[Ask|RakuScript#Ask]] instruction is executed.
 
 Rakugo script reading process is stop, and expects call of [[ask_return|Rakugo-Singleton#ask_returnresultvariant]].
 
-### menu (choices)
+### menu (choices:Array)
 send when a [[Menu|RakuScript#Menu]] instruction is executed.
 
 Rakugo script reading process is stop, and expects call of [[menu_return|Rakugo-Singleton#menu_returnindexint]].
