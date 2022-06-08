@@ -40,7 +40,7 @@ Gd.friendship = max_friendship
 Gd.friendship = Gd.max_friendship
 ```
 
-#Say
+# Say
 ```[String]```
 
 Say String
