@@ -11,7 +11,7 @@ Exemple
 
 Create a new variable with this var_name and this value assigned.
 
-If other_var_name is defined, use value of other_var_name.
+If other_var_name or char_tag.var_name is defined, use value of other_var_name or char_tag.var_name.
 
 If this variable already exist, value is replaced by new one.
 
