@@ -10,7 +10,7 @@ Rakugo.parse_script("path/to/raku_script.rk")
 
 Create a new character with this char_tag and char_name
 
-Exemple
+#### Example
 
 ```character Gd Godot```
 # Variable
@@ -22,7 +22,7 @@ If other_var_name or char_tag.var_name is defined, use value of other_var_name o
 
 If this variable already exist, value is replaced by new one.
 
-Exemple
+#### Example
 
 ```life = 5```
 
@@ -38,7 +38,7 @@ If other_var_name or char_tag.var_name is defined, use value of other_var_name o
 
 If this variable already exist on this character, value is replaced by new one.
 
-Exemple
+#### Example
 
 ```Gd.friendship = 5```
 
@@ -56,7 +56,7 @@ If no character with this char_tag is found, signal is send with an empty dictio
 
 After Say is executed, Rakugo automatically waiting, it send a [[step|Rakugo-singleton#step]] signal.
 
-Exemple
+#### Example
 
 ```Gd "Hello !"```
 ## No character
@@ -66,7 +66,7 @@ Say [String]
 
 When Say is executed, a signal [[say|Rakugo-Singleton#say-characterdictionary-textstring]] is send with empty dictionary and this String in parameter.
 
-Exemple
+#### Example
 
 ```"Hello, world !"```
 ## Use variables
@@ -74,7 +74,7 @@ Exemple
 
 You can use variables in Say, Rakugo replace them by their values in String before send signal [[say|Rakugo-Singleton#say-characterdictionary-textstring]].
 
-Exemple
+#### Example
 
 ```"My name is <Gd.name>, and I have <life> point of life"```
 # Ask
@@ -85,4 +85,4 @@ After a Menu is read, Rakugo automatically waiting a user interaction, so it sen
 
 # Jump
 ## Jump If
-# Full Exemple
+# Full Example
