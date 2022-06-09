@@ -50,7 +50,9 @@ Exemple
 
 Character with this char_tag say [String]
 
-When Say is executed, a signal [[say|Rakugo-Singleton#say-characterdictionary-textstring]] is send with dictionary of data for this character and this String in parameter.
+When Say is executed, a signal [[say|Rakugo-Singleton#say-characterdictionary-textstring]] is send with dictionary of data for the character with this char_tag and this String in parameter.
+
+If no character with this char_tag is found, signal is send with an empty dictionary.
 
 After Say is executed, Rakugo automatically waiting, it send a [[step|Rakugo-singleton#step]] signal.
 
