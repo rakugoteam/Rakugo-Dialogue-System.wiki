@@ -2,7 +2,7 @@
 ```gdscript
 extends Node
 
-const file_name = "res://Timeline.rk"
+const file_path = "res://Timeline.rk"
 
 func _ready():
   Rakugo.parser_add_regex_at_runtime("HW", "^hello_world$")
@@ -13,7 +13,7 @@ func _ready():
   Rakugo.connect("ask", self, "_on_ask")
   Rakugo.connect("menu", self, "_on_menu")
 	
-  Rakugo.parse_script(file_name)
+  Rakugo.parse_and_execute_script(file_path)
 
 func _on_say(character:Dictionary, text:String):
   prints("say", character.get("name", "null"), text)
@@ -72,7 +72,9 @@ Rakugo script reading process is stop, and expects call of [[menu_return|Rakugo-
 ### get_character(char_tag:string) -> Dictionary
 ### get_narrator() -> Dictionary
 ### parser_add_regex_at_runtime(key:String, regex:String)
-### parse_script(file_name:String)
+### parse_script(file_path:String)
+### execute_script(file_name:String)
+### parse_and_execute_script(file_path:String)
 ### save_game(save_name:String = "quick")
 ### load_game(save_name:String = "quick")
 ### is_waiting_step() -> bool
