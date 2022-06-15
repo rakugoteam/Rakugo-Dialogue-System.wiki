@@ -65,23 +65,45 @@ Rakugo script reading process is stop, and expects call of [[menu_return|Rakugo-
 ### parser_unhandled_regex(key:String, result:RegExMatch)
 
 ## Functions
+
 ### set_variable(var_name:String, value:Variant)
+
 ### get_variable(var_name:String) -> Variant
+
 ### has_variable(var_name:String) -> bool
+
 ### define_character(char_tag:String, char_name:String)
+
 ### get_character(char_tag:string) -> Dictionary
+
 ### get_narrator() -> Dictionary
+
+Returns character with name defined in **Project Settings**: *addons/rakugo/narrator/name*
+
 ### parser_add_regex_at_runtime(key:String, regex:String)
+
 ### parse_script(file_path:String)
+
 ### execute_script(file_name:String)
+
 ### parse_and_execute_script(file_path:String)
+
 ### save_game(save_name:String = "quick")
+
 ### load_game(save_name:String = "quick")
+
 ### is_waiting_step() -> bool
+
 Returns true when Rakugo script reading process is stop, and expects call of [[do_step|Rakugo-Singleton#do_step]].
+
 ### do_step()
+
 Use it when [[is_waiting_step|Rakugo-Singleton#is_waiting_step]] return true, to continue script reading process.
+
 ### is_waiting_ask_return() -> bool
+
 ### ask_return(result:Variant)
+
 ### is_waiting_menu_return() -> bool
+
 ### menu_return(index:int)
