@@ -83,8 +83,29 @@ Returns character with name defined in **Project Settings**: *addons/rakugo/narr
 ### parser_add_regex_at_runtime(key:String, regex:String)
 
 ### parse_script(file_path:String)
+Parse a script and store it. You can execute it with [[execute_script|]]
 
 ### execute_script(file_name:String)
+Execute a script previously registered with [[parse_script|]].
+
+file_name, is file_path without folder_path and extension.
+
+You can use file_path.get_file().get_basename().
+
+You do not have to use parse_script and execute_script at same time.
+
+#### Exemple
+```gdscript
+
+const file_path = "res://Timeline.rk"
+
+func _ready():
+  Rakugo.parse_script(file_path)
+
+func _process(_delta):
+  ...
+  Rakugo.execute_script(file_path.get_file().get_basename())
+```
 
 ### parse_and_execute_script(file_path:String)
 
