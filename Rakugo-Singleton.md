@@ -68,6 +68,15 @@ Rakugo script reading process is stop, and expects call of [[menu_return|Rakugo-
 
 ### set_variable(var_name:String, value:Variant)
 
+#### Exemple
+
+```gdscript
+#set or create a global variable
+set_variable("life", 5)
+
+#set or create a variable on character
+set_variable("Sy.life", 5)
+
 ### get_variable(var_name:String) -> Variant
 
 ### has_variable(var_name:String) -> bool
@@ -108,6 +117,8 @@ func _process(_delta):
 ```
 
 ### parse_and_execute_script(file_path:String)
+
+Do [[parse_script|]] and [[execute_script|]] at same time.
 
 ### save_game(save_name:String = "quick")
 
