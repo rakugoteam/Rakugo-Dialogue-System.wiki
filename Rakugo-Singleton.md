@@ -68,20 +68,39 @@ Rakugo script reading process is stop, and expects call of [[menu_return|Rakugo-
 
 ### set_variable(var_name:String, value:Variant)
 
-#### Exemple
+#### Example
 
 ```gdscript
 #set or create a global variable
-set_variable("life", 5)
+Rakugo.set_variable("life", 5)
 
 #set or create a variable on character
-set_variable("Sy.life", 5)
+Rakugo.set_variable("Sy.life", 5)
+```
 
 ### get_variable(var_name:String) -> Variant
 
+#### Example
+```gdscript
+#get a global variable
+var life = Rakugo.get_variable("life")
+
+#get a character's variable
+var sy_life = Rakugo.get_variable("Sy.life")
+```
+
 ### has_variable(var_name:String) -> bool
 
+Only works with global variable.
+
 ### define_character(char_tag:String, char_name:String)
+
+#### Example
+
+```gdscript
+# define/create a new character
+Rakugo.define_character("Sy", "Sylvie")
+```
 
 ### get_character(char_tag:string) -> Dictionary
 
