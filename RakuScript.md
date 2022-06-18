@@ -18,7 +18,7 @@ Create a new character with this char_tag and char_name
 
 Create a new variable with this var_name and this value assigned.
 
-A var_name should be 2 or more characters long (Issue is already opened [#93|https://github.com/rakugoteam/Rakugo/issues/93])
+A var_name should be 2 or more characters long (Issue is already opened [[#93|https://github.com/rakugoteam/Rakugo/issues/93]])
 
 If other_var_name or char_tag.var_name is defined, use value of other_var_name or char_tag.var_name.
 
