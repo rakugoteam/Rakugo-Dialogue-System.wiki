@@ -141,7 +141,11 @@ Do [[parse_script|]] and [[execute_script|]] at same time.
 
 ### save_game(save_name:String = "quick")
 
+Save variables and characters in user://save/save_name/save.json file.
+
 ### load_game(save_name:String = "quick")
+
+Load variables and characters from user://save/save_name/save.json file if exist.
 
 ### is_waiting_step() -> bool
 
