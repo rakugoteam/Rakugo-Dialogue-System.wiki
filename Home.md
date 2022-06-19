@@ -1,3 +1,5 @@
+Our new docs are here: https://rakugoteam.github.io/rakugo-docs/
+
 Welcome to the Rakugo wiki!
 
 # Learn
